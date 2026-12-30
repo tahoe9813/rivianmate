@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.15.1 — 2026-12-29
+
+This update migrates the production Docker image to Debian 13 (Trixie).
+
+### Docker
+
+- Replaces Alpine Linux with Debian 13 Trixie slim for build and runtime stages.
+- Replaces the `wget` health check with Node.js's built-in `fetch`.
+- Retains support for AMD64 and ARM64 platforms.
+
+### Supply chain
+
+- Adds build provenance and SBOM attestations to multi-platform release images.
+
+### Compatibility
+
+- No application configuration changes or database migrations are required.
+
+### Migrations
+
+- None.
+
 ## v0.15.0 — 2026-12-29
 
 This update adds **user-selectable map styles** throughout RivianMate.
