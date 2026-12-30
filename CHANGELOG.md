@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.16.0 — 2026-12-30
+
+This update introduces the experimental Insights dashboard.
+
+### What's new
+
+- Adds Insights (Beta), bringing driving efficiency, energy consumption, elevation and driving
+  patterns together in one analytical dashboard.
+- Adds Charging Intelligence summaries, including charging curves, power and state-of-charge
+  progression.
+- Adds Parked Energy summaries with available consumption breakdowns and estimated range impact.
+- Adds a visible Beta indicator in navigation and an experimental-results notice on the Insights
+  page.
+- Adds documentation covering telemetry sources, metric calculations, limitations and validation
+  requirements.
+
+### Compatibility
+
+- No database migrations or configuration changes are introduced by Insights.
+- Insights remains experimental while metrics are validated against broader vehicle data and longer
+  observation periods.
+
+### Migrations
+
+- None.
+
 ## v0.15.1 — 2026-12-29
 
 This update migrates the production Docker image to Debian 13 (Trixie).
