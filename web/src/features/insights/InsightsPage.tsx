@@ -1,12 +1,7 @@
 import { useQuery } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { api } from '../../api/client';
-import {
-  useChargingPages,
-  useDrivePages,
-  useInsights,
-  useUnits,
-} from '../../api/hooks';
+import { useChargingPages, useDrivePages, useInsights, useUnits } from '../../api/hooks';
 import { PageHeader } from '../../components/PageHeader';
 import { LoadOlder } from '../../components/LoadOlder';
 import { ParkedEnergyPanel } from '../../components/ParkedEnergyPanel';
@@ -26,12 +21,8 @@ function Metric(props: { label: string; value: string; detail?: string }) {
   return (
     <div className="min-w-0">
       <p className="text-xs text-(--text-muted)">{props.label}</p>
-      <p className="mt-1 text-xl font-semibold tabular-nums tracking-tight">
-        {props.value}
-      </p>
-      {props.detail && (
-        <p className="mt-1 text-xs text-(--text-muted)">{props.detail}</p>
-      )}
+      <p className="mt-1 text-xl font-semibold tabular-nums tracking-tight">{props.value}</p>
+      {props.detail && <p className="mt-1 text-xs text-(--text-muted)">{props.detail}</p>}
     </div>
   );
 }
@@ -56,19 +47,14 @@ export function InsightsPage(props: { vehicleId: string }) {
   const driveTotals = overallEfficiency(driveRecords);
   const efficiency = units.formatEfficiency(driveTotals.km, driveTotals.kwh);
 
-  const elevationDrives = driveRecords.filter(
-    (drive) => drive.elevationGainM != null,
-  );
+  const elevationDrives = driveRecords.filter((drive) => drive.elevationGainM != null);
   const totalElevationGainM = elevationDrives.reduce(
     (total, drive) => total + drive.elevationGainM!,
     0,
   );
 
   const peakSpeedKmh = driveRecords.reduce<number | null>(
-    (peak, drive) =>
-      drive.maxSpeedKmh == null
-        ? peak
-        : Math.max(peak ?? 0, drive.maxSpeedKmh),
+    (peak, drive) => (drive.maxSpeedKmh == null ? peak : Math.max(peak ?? 0, drive.maxSpeedKmh)),
     null,
   );
 
@@ -94,10 +80,9 @@ export function InsightsPage(props: { vehicleId: string }) {
       <div className="mb-6 rounded-xl border border-(--hairline) bg-(--surface-1) px-4 py-3">
         <p className="text-sm font-medium">Beta feature · Experimental results</p>
         <p className="mt-1 text-sm text-(--text-secondary)">
-          These insights are informational and are still being validated against
-          vehicle telemetry. Results may change as more driving, charging, and
-          parked-energy data becomes available. Missing telemetry and estimated
-          readings can affect the results.
+          These insights are informational and are still being validated against vehicle telemetry.
+          Results may change as more driving, charging, and parked-energy data becomes available.
+          Missing telemetry and estimated readings can affect the results.
         </p>
       </div>
 
@@ -105,10 +90,7 @@ export function InsightsPage(props: { vehicleId: string }) {
         <Panel
           title="Driving insights"
           action={
-            <Link
-              to="/drives"
-              className="text-sm text-(--accent) hover:underline"
-            >
+            <Link to="/drives" className="text-sm text-(--accent) hover:underline">
               View drives →
             </Link>
           }
@@ -154,9 +136,8 @@ export function InsightsPage(props: { vehicleId: string }) {
                 />
               </div>
               <p className="mt-4 border-t border-(--hairline) pt-3 text-xs text-(--text-muted)">
-                Only completed drives with at least 1 km and a positive reported
-                energy value are included. This is a recent sample, not lifetime
-                performance.
+                Only completed drives with at least 1 km and a positive reported energy value are
+                included. This is a recent sample, not lifetime performance.
               </p>
             </>
           )}
@@ -172,29 +153,20 @@ export function InsightsPage(props: { vehicleId: string }) {
         <Panel
           title="Charging intelligence"
           action={
-            <Link
-              to="/charging"
-              className="text-sm text-(--accent) hover:underline"
-            >
+            <Link to="/charging" className="text-sm text-(--accent) hover:underline">
               View charging →
             </Link>
           }
         >
           {charging.isPending ? (
-            <p className="py-5 text-sm text-(--text-muted)">
-              Loading charging data…
-            </p>
+            <p className="py-5 text-sm text-(--text-muted)">Loading charging data…</p>
           ) : !session ? (
-            <p className="py-5 text-sm text-(--text-muted)">
-              No charging sessions recorded yet.
-            </p>
+            <p className="py-5 text-sm text-(--text-muted)">No charging sessions recorded yet.</p>
           ) : (
             <div className="space-y-4">
               <div>
                 <p className="text-sm font-medium">{recordedDate(chargeStart(session))}</p>
-                <p className="mt-1 text-xs text-(--text-muted)">
-                  Latest recorded charging session
-                </p>
+                <p className="mt-1 text-xs text-(--text-muted)">Latest recorded charging session</p>
               </div>
 
               <div className="grid grid-cols-2 gap-5 sm:grid-cols-4">
@@ -222,19 +194,11 @@ export function InsightsPage(props: { vehicleId: string }) {
                 />
                 <Metric
                   label="Average power"
-                  value={
-                    session.avgPowerKw != null
-                      ? `${session.avgPowerKw.toFixed(1)} kW`
-                      : '—'
-                  }
+                  value={session.avgPowerKw != null ? `${session.avgPowerKw.toFixed(1)} kW` : '—'}
                 />
                 <Metric
                   label="Peak power"
-                  value={
-                    session.maxPowerKw != null
-                      ? `${session.maxPowerKw.toFixed(1)} kW`
-                      : '—'
-                  }
+                  value={session.maxPowerKw != null ? `${session.maxPowerKw.toFixed(1)} kW` : '—'}
                 />
               </div>
 
@@ -254,9 +218,8 @@ export function InsightsPage(props: { vehicleId: string }) {
                 )}
               </div>
               <p className="text-xs text-(--text-muted)">
-                Curve projections and estimates are distinguished from recorded
-                readings. Energy is identified as estimated when reported session
-                energy is unavailable.
+                Curve projections and estimates are distinguished from recorded readings. Energy is
+                identified as estimated when reported session energy is unavailable.
               </p>
             </div>
           )}
@@ -272,22 +235,15 @@ export function InsightsPage(props: { vehicleId: string }) {
         <Panel
           title="Parked energy"
           action={
-            <Link
-              to="/history"
-              className="text-sm text-(--accent) hover:underline"
-            >
+            <Link to="/history" className="text-sm text-(--accent) hover:underline">
               View history →
             </Link>
           }
         >
-          <ParkedEnergyPanel
-            insights={vehicleInsights}
-            vehicleId={props.vehicleId}
-          />
+          <ParkedEnergyPanel insights={vehicleInsights} vehicleId={props.vehicleId} />
           <p className="mt-4 border-t border-(--hairline) pt-3 text-xs text-(--text-muted)">
-            Parked-energy windows can overlap and should not be added together.
-            Breakdown categories depend on the telemetry source; unavailable
-            categories are not treated as zero.
+            Parked-energy windows can overlap and should not be added together. Breakdown categories
+            depend on the telemetry source; unavailable categories are not treated as zero.
           </p>
         </Panel>
       </div>
