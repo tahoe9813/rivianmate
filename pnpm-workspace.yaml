@@ -8,3 +8,9 @@ onlyBuiltDependencies:
 overrides:
   # drizzle-kit's legacy @esbuild-kit loader pins a vulnerable esbuild (GHSA-67mh-4wv8-2f99).
   '@esbuild-kit/core-utils>esbuild': ^0.25.0
+
+  # Resolve glob security advisories until @fastify/static supports glob 15.
+  '@fastify/static>glob': 15.0.14
+
+  # Remediate vulnerable minimatch 11.x versions in development tooling.
+  'minimatch@>=11.0.0 <11.0.25': 11.0.31
