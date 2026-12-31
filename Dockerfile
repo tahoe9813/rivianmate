@@ -32,6 +32,13 @@ FROM node:22-trixie-slim
 RUN rm -rf /usr/local/lib/node_modules/npm \
     && rm -f /usr/local/bin/npm /usr/local/bin/npx
 
+# Update Debian security packages and remove Corepack from the runtime.
+RUN apt-get update \
+    && apt-get upgrade -y \
+    && rm -rf /var/lib/apt/lists/* \
+    /usr/local/lib/node_modules/corepack \
+    /usr/local/bin/corepack
+
 WORKDIR /app
 ENV NODE_ENV=production PORT=4000
 COPY --from=runtime-deps /prod/server/node_modules ./node_modules
