@@ -40,7 +40,10 @@ RUN apt-get update \
     /usr/local/bin/corepack
 
 WORKDIR /app
+LABEL org.opencontainers.image.licenses="GPL-3.0-only"
 ENV NODE_ENV=production PORT=4000
+COPY LICENSE ./LICENSE
+COPY README.md ./README.md
 COPY --from=runtime-deps /prod/server/node_modules ./node_modules
 COPY --from=runtime-deps /prod/server/package.json ./package.json
 COPY --from=build /app/server/dist ./dist
