@@ -20,8 +20,8 @@ shown under **Settings → About**.
 - [Back up the database](./backup-restore.md). Migrations change the schema, and going back to an
   older image afterwards needs the matching backup too.
 - Keep your `.env`, especially `APP_SECRET`.
-- Read the [changelog](https://github.com/tahoe9813/rivianmate/blob/main/CHANGELOG.md) for anything you
-  have to do, such as new environment variables.
+- Read the [changelog](https://github.com/tahoe9813/rivianmate/blob/main/CHANGELOG.md) for anything
+  you have to do, such as new environment variables.
 
 ## Choosing when to update
 

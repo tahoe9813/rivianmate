@@ -59,5 +59,5 @@ Neither sends your account, name or vehicle details. Place search runs only when
 
 Don't open a public issue. Report it privately through
 [GitHub's security advisories](https://github.com/tahoe9813/rivianmate/security/advisories/new). The
-[security policy](https://github.com/tahoe9813/rivianmate/security/policy) says what's in scope and what
-to include.
+[security policy](https://github.com/tahoe9813/rivianmate/security/policy) says what's in scope and
+what to include.

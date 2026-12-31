@@ -191,7 +191,8 @@ more useful detail on charging sessions and charging speed.
 
 - None.
 
-> These are upstream release notes from blike/rivianmate. They document changes incorporated into this fork; they are not a separate fork release.
+> These are upstream release notes from blike/rivianmate. They document changes incorporated into
+> this fork; they are not a separate fork release.
 
 ## Upstream v0.14.0 (blike/rivianmate) — 2026-12-30
 

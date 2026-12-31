@@ -55,7 +55,7 @@ out. For bugs, open an issue so it isn't lost.
 
 ### How do I report a bug or ask for a feature?
 
-Use the [issue templates](https://github.com/tahoe9813/rivianmate/issues/new/choose). For bugs, include
-the RivianMate version (**Settings → About**), your vehicle model and the logs around the problem,
-with tokens, your VIN and locations removed. For security problems, follow the
+Use the [issue templates](https://github.com/tahoe9813/rivianmate/issues/new/choose). For bugs,
+include the RivianMate version (**Settings → About**), your vehicle model and the logs around the
+problem, with tokens, your VIN and locations removed. For security problems, follow the
 [security policy](https://github.com/tahoe9813/rivianmate/security/policy) instead.

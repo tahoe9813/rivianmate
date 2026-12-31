@@ -7,8 +7,8 @@ description: Ground rules, code style and how pull requests work.
 # Contribution guidelines
 
 Bug reports, fixes, features and documentation are all welcome. For anything larger than a small
-fix, [open an issue](https://github.com/tahoe9813/rivianmate/issues/new/choose) first so the approach
-can be agreed before you spend time on it. For a quick question about the code, ask on
+fix, [open an issue](https://github.com/tahoe9813/rivianmate/issues/new/choose) first so the
+approach can be agreed before you spend time on it. For a quick question about the code, ask on
 [Discord](pathname:///discord).
 
 ## Ground rules

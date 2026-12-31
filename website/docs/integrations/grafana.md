@@ -101,5 +101,6 @@ minutes. Provisioned dashboards can't be saved over; use **Save as** for your ow
 To load them by hand instead: **Dashboards → New → Import**, and upload each JSON file into one
 folder.
 
-The repository's [`docs/GRAFANA.md`](https://github.com/tahoe9813/rivianmate/blob/main/docs/GRAFANA.md)
-has the same guide alongside the files.
+The repository's
+[`docs/GRAFANA.md`](https://github.com/tahoe9813/rivianmate/blob/main/docs/GRAFANA.md) has the same
+guide alongside the files.

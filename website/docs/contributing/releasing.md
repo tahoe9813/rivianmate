@@ -6,8 +6,8 @@ description: How a RivianMate release is cut and published.
 # Releasing
 
 For maintainers. The repository's
-[`RELEASING.md`](https://github.com/tahoe9813/rivianmate/blob/main/RELEASING.md) is the source of truth;
-this is the outline.
+[`RELEASING.md`](https://github.com/tahoe9813/rivianmate/blob/main/RELEASING.md) is the source of
+truth; this is the outline.
 
 1. Update the root, server and web package versions, and add release notes to `CHANGELOG.md`.
 2. Run `pnpm install --frozen-lockfile`, `pnpm typecheck`, `pnpm lint`, `pnpm test` and
