@@ -11,7 +11,7 @@ directly. They're optional, change nothing in RivianMate, and Grafana itself isn
 RivianMate: you bring your own.
 
 The dashboards are in
-[`contrib/grafana/`](https://github.com/blike/rivianmate/tree/main/contrib/grafana).
+[`contrib/grafana/`](https://github.com/tahoe9813/rivianmate/tree/main/contrib/grafana).
 
 ## What's included
 
@@ -71,7 +71,7 @@ In Grafana: **Connections → Data sources → Add data source → PostgreSQL**.
 | TLS/SSL  | `disable` inside a Docker network                    |
 
 Or provision it from
-[`provisioning/datasources/rivianmate.yml`](https://github.com/blike/rivianmate/blob/main/contrib/grafana/provisioning/datasources/rivianmate.yml),
+[`provisioning/datasources/rivianmate.yml`](https://github.com/tahoe9813/rivianmate/blob/main/contrib/grafana/provisioning/datasources/rivianmate.yml),
 with `RIVIANMATE_GRAFANA_PASSWORD` set in Grafana's environment.
 
 ## 3. Load the dashboards
@@ -101,5 +101,5 @@ minutes. Provisioned dashboards can't be saved over; use **Save as** for your ow
 To load them by hand instead: **Dashboards → New → Import**, and upload each JSON file into one
 folder.
 
-The repository's [`docs/GRAFANA.md`](https://github.com/blike/rivianmate/blob/main/docs/GRAFANA.md)
+The repository's [`docs/GRAFANA.md`](https://github.com/tahoe9813/rivianmate/blob/main/docs/GRAFANA.md)
 has the same guide alongside the files.

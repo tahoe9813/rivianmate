@@ -3,8 +3,8 @@ services:
     build:
       context: .
       args:
-        IMAGE_REPOSITORY: ${IMAGE_REPOSITORY:-blike/rivianmate}
-    image: ${IMAGE_REPOSITORY:-blike/rivianmate}:${IMAGE_TAG:-latest}
+        IMAGE_REPOSITORY: ${IMAGE_REPOSITORY:-tahoe9813/rivianmate}
+    image: ${IMAGE_REPOSITORY:-tahoe9813/rivianmate}:${IMAGE_TAG:-latest}
     restart: always
     depends_on:
       postgres:
@@ -12,7 +12,7 @@ services:
     environment:
       DATABASE_URL: postgres://rivianmate:${POSTGRES_PASSWORD:-rivianmate}@postgres:5432/rivianmate
       APP_SECRET: ${APP_SECRET:?Set APP_SECRET to at least 32 random characters}
-      IMAGE_REPOSITORY: ${IMAGE_REPOSITORY:-blike/rivianmate}
+      IMAGE_REPOSITORY: ${IMAGE_REPOSITORY:-tahoe9813/rivianmate}
       LOG_LEVEL: ${LOG_LEVEL:-info}
       LOG_FORMAT: ${LOG_FORMAT:-pretty}
       TZ: ${TZ:-UTC}

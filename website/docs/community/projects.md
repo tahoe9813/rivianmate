@@ -11,7 +11,7 @@ page collects them. Come say hi and show yours on the [RivianMate Discord](pathn
 :::tip Add yours
 
 Built a dashboard, a widget, an e-ink display in the garage or a script that does something fun?
-[Edit this page](https://github.com/blike/rivianmate/edit/main/website/docs/community/projects.md)
+[Edit this page](https://github.com/tahoe9813/rivianmate/edit/main/website/docs/community/projects.md)
 and open a pull request with a short entry: a name, a sentence on what it does, a link, and a
 screenshot if you have one (taken in [demo mode](../contributing/development.md#demo-mode), or with
 locations cropped out).

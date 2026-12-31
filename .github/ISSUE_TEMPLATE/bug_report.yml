@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for reporting. Before you paste anything, remove Rivian tokens, passwords, your VIN, and locations.
-        For a security problem, don't open an issue: follow [SECURITY.md](https://github.com/blike/rivianmate/blob/main/SECURITY.md).
+        For a security problem, don't open an issue: follow [SECURITY.md](https://github.com/tahoe9813/rivianmate/blob/main/SECURITY.md).
   - type: textarea
     id: what-happened
     attributes:

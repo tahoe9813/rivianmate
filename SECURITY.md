@@ -15,7 +15,7 @@ please update before reporting.
 
 1. Go to the repository's **Security** tab.
 2. Choose **Report a vulnerability**
-   ([direct link](https://github.com/blike/rivianmate/security/advisories/new)).
+   ([direct link](https://github.com/tahoe9813/rivianmate/security/advisories/new)).
 
 Please include:
 

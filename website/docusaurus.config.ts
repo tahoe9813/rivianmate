@@ -6,7 +6,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const url = 'https://rivianmate.org';
 const baseUrl = '/';
 
-const repo = 'https://github.com/blike/rivianmate';
+const repo = 'https://github.com/tahoe9813/rivianmate';
 
 const config: Config = {
   title: 'RivianMate',

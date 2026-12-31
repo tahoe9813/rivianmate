@@ -207,9 +207,9 @@ function QuickStart(): ReactNode {
               <code>
                 <span className={styles.c}># 1. Get the Compose file and an .env</span>
                 {'\n'}curl -LO
-                https://raw.githubusercontent.com/blike/rivianmate/main/docker-compose.yml
+                https://raw.githubusercontent.com/tahoe9813/rivianmate/main/docker-compose.yml
                 {'\n'}curl -Lo .env
-                https://raw.githubusercontent.com/blike/rivianmate/main/.env.example
+                https://raw.githubusercontent.com/tahoe9813/rivianmate/main/.env.example
                 {'\n\n'}
                 <span className={styles.c}># 2. Set APP_SECRET and POSTGRES_PASSWORD</span>
                 {'\n'}openssl rand -hex 32

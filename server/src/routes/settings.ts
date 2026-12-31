@@ -149,7 +149,7 @@ export async function lookupChoicePending(ctx: Pick<AppContext, 'db'>): Promise<
 /** App-wide display preferences (single-user app, so stored server-side). */
 export async function settingsRoutes(app: FastifyInstance, ctx: AppContext): Promise<void> {
   const version = loadVersion();
-  const imageRepository = process.env.IMAGE_REPOSITORY || 'blike/rivianmate';
+  const imageRepository = process.env.IMAGE_REPOSITORY || 'tahoe9813/rivianmate';
 
   app.get('/api/version', async (): Promise<VersionResponse> => {
     const update = await checkDockerUpdate(imageRepository, version.version);

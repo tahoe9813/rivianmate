@@ -1,5 +1,38 @@
 # Changelog
 
+## v0.17.0 — 2026-12-31
+
+This release integrates the upstream Blike RivianMate v0.14.0 release into the Tahoe9813 fork,
+retaining the fork's existing v0.16.0 features and enhancements.
+
+### Upstream integration
+
+- Adds Gear Guard status reporting.
+- Adds Grafana dashboards and related vehicle-health metrics.
+- Improves charging-session handling, including paused and resumed sessions.
+- Filters impossible drive-speed readings.
+- Improves charging-location identification, including optional OpenStreetMap address lookups.
+- Adds authenticator-app verification support.
+- Includes upstream fixes for vehicle selection, imported coordinates, charging-limit display and
+  Grafana Vampire Drain reporting.
+
+### Fork continuity
+
+- Retains charging analytics, battery capacity estimates, charging costs and charging intelligence.
+- Retains Insights (Beta), map styles, battery SOC drive profiles and the fork's Docker publishing
+  infrastructure.
+- Preserves Debian 13 Trixie and AMD64/ARM64 image support.
+
+### Privacy
+
+- Upstream address lookups can send charge-location coordinates to OpenStreetMap. This can be
+  disabled under Settings → General → Outside services.
+
+### Attribution
+
+- Integrates upstream blike/rivianmate v0.14.0 (commit a155c25).
+- Fork-specific development and releases are maintained at tahoe9813/rivianmate.
+
 ## v0.16.0 — 2026-12-30
 
 This update introduces the experimental Insights dashboard.

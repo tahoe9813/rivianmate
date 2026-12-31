@@ -26,7 +26,7 @@ Made something else? Share it on the [community projects](../community/projects.
   `127.0.0.1` or your LAN only.
 - **Treat the schema as internal.** Table layouts can change between releases. The Grafana
   dashboards in the repository are kept in step with the schema; your own queries may need updating
-  after an upgrade. The [changelog](https://github.com/blike/rivianmate/blob/main/CHANGELOG.md)
+  after an upgrade. The [changelog](https://github.com/tahoe9813/rivianmate/blob/main/CHANGELOG.md)
   notes schema changes.
 
 ## Reaching the database

@@ -21,7 +21,7 @@ browser session cookie (API keys receive `403 Forbidden`) and may change shape b
 :::
 
 Response TypeScript types are defined in
-[`server/src/api-types.ts`](https://github.com/blike/rivianmate/blob/main/server/src/api-types.ts).
+[`server/src/api-types.ts`](https://github.com/tahoe9813/rivianmate/blob/main/server/src/api-types.ts).
 
 ## Authentication & creating an API key
 

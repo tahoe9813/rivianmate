@@ -49,7 +49,7 @@ COPY --from=build /app/web/dist ./web-dist
 # Shown in Settings → About; declared last so a new commit only changes this layer.
 ARG GIT_COMMIT=""
 ENV GIT_COMMIT=$GIT_COMMIT
-ARG IMAGE_REPOSITORY="blike/rivianmate"
+ARG IMAGE_REPOSITORY="tahoe9813/rivianmate"
 ENV IMAGE_REPOSITORY=$IMAGE_REPOSITORY
 USER node
 EXPOSE 4000

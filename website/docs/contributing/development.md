@@ -24,7 +24,7 @@ RivianMate is TypeScript from end to end.
 ## Run it
 
 ```bash
-git clone https://github.com/blike/rivianmate.git
+git clone https://github.com/tahoe9813/rivianmate.git
 cd rivianmate
 
 # PostgreSQL on localhost:5433

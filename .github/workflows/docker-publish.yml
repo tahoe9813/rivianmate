@@ -47,7 +47,7 @@ jobs:
             ${{ github.repository_owner }}/rivianmate:edge
             ${{ github.repository_owner }}/rivianmate:${{ github.sha }}
           labels: |
-            org.opencontainers.image.source=https://github.com/blike/rivianmate
+            org.opencontainers.image.source=https://github.com/tahoe9813/rivianmate
             org.opencontainers.image.revision=${{ github.sha }}
             org.opencontainers.image.version=${{ github.ref_name }}
           cache-from: type=gha

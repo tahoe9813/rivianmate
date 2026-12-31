@@ -4,10 +4,10 @@
 </h1>
 
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
-[![Build status](https://img.shields.io/github/actions/workflow/status/blike/rivianmate/docker-publish.yml?branch=main&label=build)](https://github.com/blike/rivianmate/actions/workflows/docker-publish.yml)
-[![Latest version](https://img.shields.io/github/v/release/blike/rivianmate?sort=semver&label=version&color=brightgreen)](https://github.com/blike/rivianmate/releases/latest)
-[![Docker image size](https://img.shields.io/docker/image-size/mitchvitale/rivianmate/latest?label=image%20size)](https://hub.docker.com/r/mitchvitale/rivianmate/tags)
-[![Docker pulls](https://img.shields.io/docker/pulls/mitchvitale/rivianmate)](https://hub.docker.com/r/mitchvitale/rivianmate)
+[![Build status](https://img.shields.io/github/actions/workflow/status/tahoe9813/rivianmate/docker-publish.yml?branch=main&label=build)](https://github.com/tahoe9813/rivianmate/actions/workflows/docker-publish.yml)
+[![Latest version](https://img.shields.io/github/v/release/tahoe9813/rivianmate?sort=semver&label=version&color=brightgreen)](https://github.com/tahoe9813/rivianmate/releases/latest)
+[![Docker image size](https://img.shields.io/docker/image-size/tahoe9813/rivianmate/latest?label=image%20size)](https://hub.docker.com/r/tahoe9813/rivianmate/tags)
+[![Docker pulls](https://img.shields.io/docker/pulls/tahoe9813/rivianmate)](https://hub.docker.com/r/tahoe9813/rivianmate)
 
 **A self-hosted data logger and dashboard for your Rivian.**
 
@@ -144,8 +144,8 @@ PostgreSQL database.
 ```
 mkdir rivianmate && cd rivianmate
 
-curl -LO https://raw.githubusercontent.com/blike/rivianmate/main/docker-compose.yml
-curl -Lo .env https://raw.githubusercontent.com/blike/rivianmate/main/.env.example
+curl -LO https://raw.githubusercontent.com/tahoe9813/rivianmate/main/docker-compose.yml
+curl -Lo .env https://raw.githubusercontent.com/tahoe9813/rivianmate/main/.env.example
 ```
 
 **2. Configure environment variables**
@@ -283,8 +283,8 @@ See the [Changelog](CHANGELOG.md) for release notes and changes.
 
 ### Docker Images
 
-Prebuilt images are available on [Docker Hub](https://hub.docker.com/r/mitchvitale/rivianmate) under
-`mitchvitale/rivianmate`.
+Prebuilt images are available on [Docker Hub](https://hub.docker.com/r/tahoe9813/rivianmate) under
+`tahoe9813/rivianmate`.
 
 | Tag         | Description                                                        |
 | ----------- | ------------------------------------------------------------------ |
@@ -354,7 +354,7 @@ To run RivianMate locally, you'll need Node.js 22+, pnpm 10+, and Docker.
 **1. Clone the repository**
 
 ```
-git clone https://github.com/blike/rivianmate.git
+git clone https://github.com/tahoe9813/rivianmate.git
 cd rivianmate
 ```
 
@@ -419,7 +419,7 @@ Contributions are welcome! Whether you're reporting a bug, suggesting a feature,
 documentation, or submitting code, your help is appreciated.
 
 - **Bug reports and feature requests:** Open a
-  [GitHub issue](https://github.com/blike/rivianmate/issues).
+  [GitHub issue](https://github.com/tahoe9813/rivianmate/issues).
 - **Code contributions:** Fork the repository and submit a pull request.
 - **Larger changes:** Please open an issue to discuss your proposal before beginning significant
   work.

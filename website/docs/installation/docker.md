@@ -21,8 +21,8 @@ database.
 ```bash
 mkdir rivianmate && cd rivianmate
 
-curl -LO https://raw.githubusercontent.com/blike/rivianmate/main/docker-compose.yml
-curl -Lo .env https://raw.githubusercontent.com/blike/rivianmate/main/.env.example
+curl -LO https://raw.githubusercontent.com/tahoe9813/rivianmate/main/docker-compose.yml
+curl -Lo .env https://raw.githubusercontent.com/tahoe9813/rivianmate/main/.env.example
 ```
 
 The Compose file looks like this:
@@ -30,7 +30,7 @@ The Compose file looks like this:
 ```yaml title="docker-compose.yml"
 services:
   rivianmate:
-    image: mitchvitale/rivianmate:latest
+    image: tahoe9813/rivianmate:latest
     restart: always
     depends_on:
       postgres:
@@ -131,4 +131,4 @@ Don't publish port 4000 to the internet. To open RivianMate away from home, use 
 | `edge`       | The newest build from `main`, including unreleased changes |
 
 Pin a version tag if you want to decide when upgrades happen. Tags are listed on
-[Docker Hub](https://hub.docker.com/r/mitchvitale/rivianmate/tags).
+[Docker Hub](https://hub.docker.com/r/tahoe9813/rivianmate/tags).

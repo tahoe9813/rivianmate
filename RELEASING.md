@@ -30,7 +30,7 @@
    the tag are pushed together, the workflow waits up to ten minutes for the commit image. If the
    main build fails or takes longer, fix/retry that build and rerun the tag workflow once the image
    is available. Both workflows require `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` Actions secrets
-   with permission to push `mitchvitale/rivianmate`.
+   with permission to push `tahoe9813/rivianmate`.
 
 5. Publish a GitHub release from the existing tag, using the corresponding changelog entry and
    upgrade instructions as its notes. Mark a stable release as latest (or as a pre-release for

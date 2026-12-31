@@ -7,7 +7,7 @@ description: Ground rules, code style and how pull requests work.
 # Contribution guidelines
 
 Bug reports, fixes, features and documentation are all welcome. For anything larger than a small
-fix, [open an issue](https://github.com/blike/rivianmate/issues/new/choose) first so the approach
+fix, [open an issue](https://github.com/tahoe9813/rivianmate/issues/new/choose) first so the approach
 can be agreed before you spend time on it. For a quick question about the code, ask on
 [Discord](pathname:///discord).
 
@@ -52,10 +52,10 @@ Use the issue templates. The RivianMate version, your vehicle model and the serv
 problem help most. Remove tokens, your VIN and locations from anything you paste.
 
 Security problems go through the
-[security policy](https://github.com/blike/rivianmate/security/policy), not public issues.
+[security policy](https://github.com/tahoe9813/rivianmate/security/policy), not public issues.
 
 ## License
 
 RivianMate is licensed under the
-[GNU General Public License v3.0](https://github.com/blike/rivianmate/blob/main/LICENSE). By
+[GNU General Public License v3.0](https://github.com/tahoe9813/rivianmate/blob/main/LICENSE). By
 contributing, you agree your contribution is released under the same license.

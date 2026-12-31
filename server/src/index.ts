@@ -71,7 +71,7 @@ async function main(): Promise<void> {
     ? mockFactory(config.MOCK_SCENE)
     : realFactory(governor, logger);
 
-  const userAgent = `RivianMate/${loadVersion().version ?? 'dev'} (self-hosted; https://github.com/blike/rivianmate)`;
+  const userAgent = `RivianMate/${loadVersion().version ?? 'dev'} (self-hosted; https://github.com/tahoe9813/rivianmate)`;
   const monitor = new VehicleMonitor(
     db,
     tokenStore,

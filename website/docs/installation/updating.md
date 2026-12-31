@@ -20,13 +20,13 @@ shown under **Settings → About**.
 - [Back up the database](./backup-restore.md). Migrations change the schema, and going back to an
   older image afterwards needs the matching backup too.
 - Keep your `.env`, especially `APP_SECRET`.
-- Read the [changelog](https://github.com/blike/rivianmate/blob/main/CHANGELOG.md) for anything you
+- Read the [changelog](https://github.com/tahoe9813/rivianmate/blob/main/CHANGELOG.md) for anything you
   have to do, such as new environment variables.
 
 ## Choosing when to update
 
 `latest` moves with every stable release. To upgrade on your own schedule, pin a version in
-`docker-compose.yml`, for example `mitchvitale/rivianmate:0.12`, and change it when you're ready. To
+`docker-compose.yml`, for example `tahoe9813/rivianmate:0.12`, and change it when you're ready. To
 try changes before they're released, use `edge`; expect rough edges.
 
 ## Rolling back
